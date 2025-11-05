@@ -1,7 +1,7 @@
 # ivanmukotcha
 # 👋 Hi, i am Mukotcha Ng'ise Ivan !
-🎓 Étudiante en informatique de gestion à l’Université de l’Assomption au Congo  
-💻 Passionnée par le développement web (HTML, CSS, JavaScript, PHP) et le developpement mobile (flutter) 
+🎓 Étudiant en informatique de gestion à l’Université de l’Assomption au Congo  
+💻 Passionné par le développement web (HTML, CSS, JavaScript, PHP) et le developpement mobile (flutter) 
 🚀 J’aime apprendre, créer et collaborer sur des projets inspirants !
 
 ### 🧠 Compétences
